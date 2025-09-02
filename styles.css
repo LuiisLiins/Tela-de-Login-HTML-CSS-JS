@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(./ImagemSaude.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    width: 420px;
+    background-color: rgba(0, 0, 0, .1);
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    color: #222;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .8);
+    backdrop-filter: blur(30px);
+}
+
+.container h1 {
+    font-size: 2.5em;
+    text-align: center;
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, .4);
+    border-radius: 40px;
+    outline: none;
+    font-size: 1.2em;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+}
+
+.input-box input::placeholder {
+    color: #222;
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    color: #222;
+    cursor: default;
+}
+
+.input-box i.lock-icon {
+    cursor: pointer;
+}
+
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    margin: -15px 0 15px;
+}
+
+.remember-forgot label input {
+    accent-color: #222;
+    margin-right: 5px;
+}
+
+.remember-forgot a {
+    color: #222;
+    text-decoration: none;
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline;
+}
+
+.login {
+    width: 100%;
+    height: 50px;
+    background-color: #222;
+    border: none;
+    border-radius: 40px;
+    font-size: 1.2em;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 0 10px #222;
+    margin-top: 20px;
+}
+
+.login:hover {
+    background-color: transparent;
+    border:#222 2px solid;
+    color: #222;
+    transition: 0.5s;
+}
+
+.register-link {
+    text-align: center;
+    margin: 20px 0 10px;
+    font-size: 1em;
+}
+
+.register-link a {
+    color: #222;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
